@@ -64,7 +64,7 @@
         Impossible de charger les produits
       </p>
       <p class="text-sm text-stone-600 mb-5">
-        Vérifiez votre connexion internet puis réessayez.
+        Le catalogue est momentanément indisponible. Merci de réessayer dans un instant.
       </p>
       <button type="button" @click="refresh()" class="btn">
         Réessayer

@@ -28,7 +28,7 @@
     </div>
 
     <NuxtLink :to="`/products/${product.id}`" class="btn w-full mt-4">
-      View details
+      Voir les détails
     </NuxtLink>
   </article>
 </template>

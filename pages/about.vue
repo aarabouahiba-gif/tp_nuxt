@@ -2,19 +2,20 @@
   <section class="max-w-3xl mx-auto py-4">
     <div class="mb-12">
       <p class="text-xs uppercase tracking-widest text-teal-700 font-semibold mb-3">
-        À propos du TP
+        Notre Maison
       </p>
-      <h1 class="font-serif text-4xl sm:text-5xl text-stone-900 mb-4">
-        Comment cette application fonctionne ?
+      <h1 class="font-serif text-4xl sm:text-5xl text-stone-900 mb-4 leading-tight">
+        Une boutique à taille humaine, guidée par la justesse.
       </h1>
       <p class="text-stone-600 text-lg leading-relaxed">
-        Plutôt que d'empiler du code inutile, chaque dossier de Nuxt 3 joue un rôle précis pour garder le projet lisible et facile à maintenir.
+        Chez L'Échoppe, nous croyons qu'un bel objet du quotidien n'a pas besoin d'en faire trop.
+        Chaque référence de notre collection est retenue pour son utilité, son confort et sa tenue dans le temps.
       </p>
     </div>
 
     <div class="divide-y divide-stone-200 border-y border-stone-200">
       <div
-        v-for="item in pillars"
+        v-for="item in commitments"
         :key="item.step"
         class="py-6 grid grid-cols-1 sm:grid-cols-12 gap-3 sm:gap-6 items-baseline"
       >
@@ -30,40 +31,40 @@
 
     <div class="mt-10 flex flex-wrap items-center justify-between gap-4 rounded-2xl bg-[#EAE5DA]/70 px-6 py-5">
       <p class="text-sm text-stone-700">
-        Prêt à voir le résultat concret avec les données de l'API ?
+        Envie de découvrir nos pièces disponibles dès maintenant ?
       </p>
       <NuxtLink to="/products" class="btn">
-        Voir les produits →
+        Explorer la collection →
       </NuxtLink>
     </div>
   </section>
 </template>
 
 <script setup>
-const pillars = [
+const commitments = [
   {
     step: '01',
-    title: 'Routage par fichiers',
+    title: 'Sélection exigeante',
     description:
-      'Chaque fichier dans pages/ crée automatiquement sa route (/ , /about, /products et la route dynamique /products/:id) sans routeur manuel.'
+      'Des pièces polyvalentes — du manteau de mi-saison aux bijoux du quotidien — retenues pour leur coupe et leur durabilité.'
   },
   {
     step: '02',
-    title: 'Layouts réutilisables',
+    title: 'Prix justes & clairs',
     description:
-      'default.vue encadre les pages éditoriales, tandis que Product.vue offre un en-tête épuré dédié à la navigation dans le catalogue.'
+      'Pas de fausses promotions ni de frais cachés : nos tarifs reflètent la qualité réelle de chaque article tout au long de l’année.'
   },
   {
     step: '03',
-    title: 'Composants ciblés',
+    title: 'Préparation attentive',
     description:
-      'ProductCard affiche chaque vignette de la grille et ProductDetails met en scène la fiche complète d’un article.'
+      'Chaque commande est contrôlée puis emballée avec soin afin de vous parvenir en parfait état sous 48 heures ouvrées.'
   },
   {
     step: '04',
-    title: 'Appels API propres',
+    title: 'Accompagnement simple',
     description:
-      'useFetch récupère la liste des produits et chaque fiche individuelle avec une clé unique par identifiant pour éviter le cache croisé.'
+      'Un doute sur une taille, une matière ou un retour ? Nous privilégions des échanges directs, rapides et sans complication.'
   }
 ]
 </script>

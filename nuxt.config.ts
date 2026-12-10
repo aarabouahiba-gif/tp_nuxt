@@ -1,16 +1,16 @@
 // https://nuxt.com/docs/api/configuration/nuxt-config
 export default defineNuxtConfig({
   compatibilityDate: '2024-04-03',
-  devtools: { enabled: true },
+  devtools: { enabled: false },
   devServer: {
     host: '127.0.0.1'
   },
   modules: ['@nuxtjs/tailwindcss'],
   app: {
     head: {
-      title: "L'Échoppe — Boutique Nuxt 3",
+      title: "L'Échoppe — Sélection d'essentiels",
       meta: [
-        { name: 'description', content: 'TP 1 Nuxt 3 — Boutique simple et créative avec Tailwind CSS et FakeStoreAPI.' }
+        { name: 'description', content: "L'Échoppe — Boutique en ligne de vêtements, bijoux et essentiels du quotidien." }
       ],
       link: [
         { rel: 'preconnect', href: 'https://fonts.googleapis.com' },
